@@ -115,3 +115,9 @@ Create/sign in to a GroqCloud account, generate an API key from the Groq Console
 For instructor evaluation, this submission can include a dedicated `.env` file containing a **temporary evaluation key**. Use a key created specifically for grading, apply provider-side limits if available, and revoke it after evaluation.
 
 > Security note: never package a personal or long-lived API credential. If a credential has ever been exposed elsewhere, revoke it and create a fresh instructor-only evaluation key.
+
+## LinkedIn portfolio
+
+**Project title:** PhysiMat-RAG — Physics-Grounded Multi-Agent RAG for Materials Science
+
+Listed in the Projects section of [John Onyango Agumba’s LinkedIn profile](https://www.linkedin.com/in/john-agumba-jakobura/).
