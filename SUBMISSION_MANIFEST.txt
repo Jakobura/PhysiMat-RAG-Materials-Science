@@ -1,0 +1,39 @@
+PhysiMat-RAG Capstone Submission
+
+Required executable files:
+- app.py
+- requirements.txt
+- .env
+- .env.example
+- check_groq.py
+- smoke_test.py
+- pytest.ini
+- run_windows.bat
+- run_mac_linux.sh
+- Dockerfile
+
+Source code:
+- src/physimat_rag/
+
+Tests:
+- tests/
+
+Sample test data:
+- sample_data/
+
+Documentation:
+- README.md
+- docs/CAPSTONE_DOCUMENTATION.md
+- docs/ARCHITECTURE.md
+- docs/CAPSTONE_REQUIREMENTS_ASSESSMENT.md
+- docs/GROQ_SETUP.md
+- docs/INSTRUCTOR_TEST_GUIDE.md
+- docs/INSTRUCTOR_PROJECT_REPORT.docx
+
+Credential note:
+- .env is included for instructor evaluation and must contain only a temporary grading key.
+
+Excluded intentionally for reproducibility:
+- .venv (machine-specific dependencies; recreate using requirements.txt)
+- populated chroma_db contents (generated at runtime)
+- caches and compiled Python files

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+chroma_db/*
+!chroma_db/.gitkeep
+.streamlit/secrets.toml
+.pytest_cache/
+*.zip
+*API Key*

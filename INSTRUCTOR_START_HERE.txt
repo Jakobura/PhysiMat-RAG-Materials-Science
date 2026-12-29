@@ -1,0 +1,32 @@
+PHYSIMAT-RAG CAPSTONE — INSTRUCTOR START HERE
+
+Recommended environment
+- Windows 10/11, macOS, or Linux
+- Python 3.11 or 3.12
+- Internet access for first-time dependency/model download
+
+FASTEST WINDOWS START
+1. Extract the entire ZIP to a normal folder.
+2. Open the project folder.
+3. Confirm .env contains a valid GROQ_API_KEY.
+4. Double-click run_windows.bat (or run it from Command Prompt).
+5. When Streamlit opens, use the Instructor test tab.
+6. Upload files from sample_data and click Build knowledge base.
+7. Ask a guided question and inspect Evidence, Physics, Falsification, Validation, and Agent trace.
+
+MAC/LINUX
+1. Open Terminal in this folder.
+2. Confirm .env contains a valid GROQ_API_KEY.
+3. Run: chmod +x run_mac_linux.sh
+4. Run: ./run_mac_linux.sh
+
+OPTIONAL VERIFICATION
+- python smoke_test.py
+- python check_groq.py
+- pytest -q
+
+PROJECT REPORT
+Open: docs/INSTRUCTOR_PROJECT_REPORT.docx
+
+SECURITY
+Use a fresh temporary Groq key for grading and revoke it after evaluation.

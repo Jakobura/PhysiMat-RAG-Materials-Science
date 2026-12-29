@@ -1,0 +1,12 @@
+PhysiMat-RAG demonstration laboratory notes.
+
+Three silver nanoparticle samples were synthesized at different temperatures.
+Sample A was synthesized at 40 degrees Celsius.
+Sample B was synthesized at 60 degrees Celsius.
+Sample C was synthesized at 80 degrees Celsius.
+
+UV-Vis measurements showed peak wavelengths near 425 nm, 418 nm, and 410 nm
+for Samples A, B, and C respectively.
+
+These notes are demonstration data only and are not intended as a peer-reviewed
+scientific conclusion.
