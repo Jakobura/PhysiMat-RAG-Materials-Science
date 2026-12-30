@@ -25,7 +25,7 @@ PhysiMat-RAG is a capstone-ready Generative AI application that allows users to 
 
 1. Install **Python 3.11 or 3.12** (recommended for the most reliable ML-package compatibility).
 2. Open Command Prompt or PowerShell in this folder.
-3. Open the included `.env` file and confirm `GROQ_API_KEY` contains a valid Groq key.
+3. Copy `.env.example` to a local `.env` file and set your own `GROQ_API_KEY`. Never commit credentials.
 4. Run:
 
 ```bash
@@ -51,7 +51,7 @@ Activate it, then:
 pip install -r requirements.txt
 ```
 
-Confirm the included `.env` contains a valid `GROQ_API_KEY`, then run:
+Create a local `.env` from `.env.example`, set your own `GROQ_API_KEY`, then run:
 
 ```bash
 streamlit run app.py
@@ -112,12 +112,19 @@ The embedding layer remains local through SentenceTransformers, so document embe
 
 Create/sign in to a GroqCloud account, generate an API key from the Groq Console, copy `.env.example` to `.env`, and paste the key after `GROQ_API_KEY=`.
 
-For instructor evaluation, this submission can include a dedicated `.env` file containing a **temporary evaluation key**. Use a key created specifically for grading, apply provider-side limits if available, and revoke it after evaluation.
-
-> Security note: never package a personal or long-lived API credential. If a credential has ever been exposed elsewhere, revoke it and create a fresh instructor-only evaluation key.
+For instructor evaluation, provision the credential through a secure, private channel; do not package or publish any active key. Revoke exposed credentials immediately.
 
 ## LinkedIn portfolio
 
 **Project title:** PhysiMat-RAG — Physics-Grounded Multi-Agent RAG for Materials Science
 
 Listed in the Projects section of [John Onyango Agumba’s LinkedIn profile](https://www.linkedin.com/in/john-agumba-jakobura/).
+
+
+## Research collaboration and reuse
+
+- [Research profile and related projects](https://github.com/Jakobura) · [ORCID](https://orcid.org/0000-0003-1990-9137)
+- [Contributing and research collaboration](CONTRIBUTING.md)
+- [Data access, provenance and limitations](DATA.md)
+- [Machine-readable citation](CITATION.cff)
+
