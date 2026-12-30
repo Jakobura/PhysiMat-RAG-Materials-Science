@@ -1,0 +1,3 @@
+# Data and privacy
+
+Use the repository's `sample_data/` examples after checking their source and permissions. Upload only documents you are authorized to process. Document ingestion and embedding occur in the application; retrieved text may be transmitted to the configured Groq API for inference. Do not upload confidential, patient, proprietary or personally identifying data unless your authorization and provider terms permit it. Keep API credentials in a local untracked `.env`, based on `.env.example`; never publish keys. Review the vector-store content and derived exports before public distribution. See [README.md](README.md) for setup and limitations.
