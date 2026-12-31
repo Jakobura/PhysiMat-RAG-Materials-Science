@@ -1,5 +1,7 @@
 # PhysiMat-RAG
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817627.svg)](https://doi.org/10.5281/zenodo.25817627)
+
 **Physics-Grounded Falsification-Gated Multi-Agent Retrieval-Augmented Generation for Materials Science and Nanotechnology Decision Support**
 
 PhysiMat-RAG is a capstone-ready Generative AI application that allows users to upload enterprise/scientific documents in PDF, TXT, CSV, and Excel formats and ask natural-language questions. The system ingests and chunks documents, generates embeddings, stores them in a vector database, retrieves semantically relevant evidence, uses an LLM to reason over the retrieved context, applies multiple agent roles, checks physics consistency, searches for contradictory evidence, validates the final answer, and returns a grounded response with sources.
@@ -140,3 +142,7 @@ See [reproducible examples and verification guidance](examples/README.md). These
 - Independent reproducibility and collaboration: [open research issue](https://github.com/Jakobura/PhysiMat-RAG-Materials-Science/issues/1).
 
 This is a research pre-release, not a production-ready or independently validated release. Existing licensing terms remain unchanged.
+
+## Archived software citation
+
+The exact GitHub release [v0.1.0-alpha.1](https://github.com/Jakobura/PhysiMat-RAG-Materials-Science/releases/tag/v0.1.0-alpha.1) is archived on Zenodo: **[10.5281/zenodo.25817627](https://doi.org/10.5281/zenodo.25817627)**. Cite this DOI when using that specific software archive.
